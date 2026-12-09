@@ -26,6 +26,7 @@ style.css                         feuille commune, index.html liste toutes les a
 | Slug | App | Source |
 |---|---|---|
 | `predisport` | Pêche en mer – Predisport, app **Android** : `cgu-android`, `confidentialite`, `suppression-compte` (page exigée par Google Play), fr + en/de/es/it (suppression : fr + en). L'iOS garde ses pages sur www.predisport.com | `~/Code/android/predisport-android` : `python3 scripts/export_legal.py <ce dépôt>` (texte de `ui/legal/LegalContent.kt` + `strings_legal.xml`, et `docs/DELETE_ACCOUNT_PAGE.md`) |
+| `scantoiture` | Scan Toiture, outil web pour couvreurs : `cgu`, `confidentialite`, `mentions-legales` (pages aussi servies sur scantoiture.com) | `Developer/scantoiture/web/src/routes/{conditions,confidentialite,mentions-legales}` : `cd web && npm run build` puis `python3 scripts/export_legal.py ../legal` (refuse s'il reste un blanc « à compléter ») |
 | `envie` | Envies (fr + en) | `Developer/Envie/Legal/*.md` (`pk legal --root .` ; EULA ASC rejouée par `scripts/asc_eula.mjs --apply`) |
 
 **Apps retirées de la vente le 14/11/2026, pages conservées** (les apps installées y renvoient ; l'abonné d'Anti-Dépense
