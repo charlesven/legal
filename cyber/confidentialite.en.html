@@ -10,7 +10,7 @@
 <main>
 <p class="app">Cyber</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Updated December 14, 2026 · <a href="cgu.en.html">Terms of Use</a> · <a href="./">Support</a> · <a href="confidentialite.html">Français</a> · <a href="../">All apps</a></p>
+<p class="meta">Updated December 17, 2026 · <a href="cgu.en.html">Terms of Use</a> · <a href="./">Support</a> · <a href="confidentialite.html">Français</a> · <a href="../">All apps</a></p>
 <h2>Data controller</h2>
 <p>This is a translation provided for convenience; the French version is the legally binding text.</p>
 <p>Charles Venayre, sole trader (entrepreneur individuel, EI), publisher of Cyber (offered under the name CyberAmiral), 36 ter cours des Écoles, 17740 Sainte-Marie-de-Ré, France, La Rochelle Trade and Companies Register 511 413 452. Contact: charlesvenayre@me.com. This policy applies to the website, the client area and the apps. This policy describes the data that Cyber processes, why, with whom it is shared and how long it is kept.</p>
@@ -25,6 +25,10 @@
 <li><strong>The raw results of each check</strong> (detailed technical evidence) are kept for <strong>twelve months</strong>, then deleted; only the normalised findings and the report remain beyond that.</li>
 <li><strong>Monitoring of monitored domains</strong>: to detect that a website has been hacked or defaced, Cyber keeps a reference of its home page as a visitor sees it: an <strong>extract of its visible text</strong> (2,000 characters at most) together with a fingerprint of the page, its title, the addresses of the scripts it loads and the public DNS responses of the domain. Only the latest extract is kept: it is replaced at each check and deleted as soon as you remove the domain from monitoring. It contains only what the page publicly displays: Cyber opens no form and no restricted page.</li>
 </ul>
+<h2>Continuous monitoring and traps</h2>
+<p>For a domain with a subscription, Cyber checks every five minutes whether the site's home page answers, with its response code and response time. These measurements are kept for 90 days, then only their daily summary, for two years.</p>
+<p>If you place a trap (a fake configuration file on your site, a fake access in your mailbox, a beacon against site copying, a fake name in your DNS zone), it is served by a technical relay of Cyber, hosted by Cloudflare, under a neutral name. When someone uses it, Cyber records: the date, the type of hit, the beginning of their IP address (the first three numbers of an IPv4 address, the beginning of an IPv6 address), a fingerprint of the full address computed with a secret key (to recognise the same visitor without keeping their address), the browser they declare and, for the beacon, the name of the site showing the copy. These hits are used only to detect an attack and alert you; they are deleted after 90 days. The beacon is also used to count page loads in five-minute slots, without IP address or browser (the site's "pulse"); the DNS trap only counts the number of queries, without any address. These counters are kept for 90 days, then their daily summary for two years.</p>
+<p>The people concerned are the visitors of your site or mailbox who touch a trap. For this data, you remain the controller and the publisher acts as your processor, as for data met during a check (see "Personal data on the checked site"). Removing a trap immediately stops all collection for that trap.</p>
 <h2>Microsoft 365 and Google Workspace (read-only)</h2>
 <p>If you connect your Microsoft 365 or Google Workspace account, with an administrator's consent, Cyber reads, in read-only mode and without ever changing anything: the list of accounts in your organisation and their names, the status of two-factor authentication per person, sign-in logs (legacy authentication methods, last sign-in), rules forwarding e-mails to the outside, external sharing of documents and the status of the audit log. Cyber never reads the content of your messages or of your files. The access token is encrypted (AES-256-GCM) and can never be read in clear text once it has been saved. You can cut this connection at any time from the app, or directly with Microsoft or Google. Retention: the latest check result per provider.</p>
 <h2>DMARC reports</h2>
@@ -92,6 +96,7 @@
 <li><strong>Meta Platforms Ireland</strong>, for the measurement of advertising campaigns, <strong>only if you have allowed tracking</strong> in Apple's window (see "Advertising and campaign measurement").</li>
 <li><strong>Resend</strong>, for sending the service's e-mails (see "E-mails"): it receives the recipient's address and the content of the e-mail; sent from its servers in the European Union, any transfers outside the Union being governed by the European Commission's standard contractual clauses.</li>
 <li><strong>Cloudflare Email Routing</strong>, to receive the DMARC reports that mail providers send to Cyber's receiving address (see "DMARC reports").</li>
+<li><strong>Cloudflare</strong> (Workers), to serve the traps you place and forward each hit to our database (see "Continuous monitoring and traps"): it receives the visitor's request, including their IP address, and keeps it no longer than its technical logs.</li>
 <li><strong>Apple Push Notification service</strong> and, on Android, <strong>Firebase Cloud Messaging</strong> (Google), to deliver the app's notifications to your device (see Notifications).</li>
 <li><strong>Hetzner Online GmbH</strong>, in Germany (European Union), host of the test servers, which run the technical tests you have authorised from fixed addresses, listed in the app ("Who tests your website") and in your signed agreement, and host of the website and customer area (files without personal data; the visit log, described in "Cookies", stays on this server).</li>
 <li>The electronic signature of the agreement authorising the check of your website is carried out by ourselves, in the app, through the signatory's account (declaration accepted, confirmation on the device or by the two-factor authentication code): we do not use a third-party electronic signature provider.</li>
@@ -104,7 +109,7 @@
 <li><strong>Your identity provider</strong>, if you enable your organisation's single sign-on (SSO).</li>
 </ul>
 <h2>Transfers outside the European Union</h2>
-<p>Service data is hosted in the European Union (Supabase, Hetzner). Some processors listed above belong to groups established outside the Union, in particular in the United States (Anthropic, Stripe, Resend, Apple, Google, Meta, Shodan), or in Australia (Have I Been Pwned, which receives only the addresses to check). Where they process personal data outside the Union, the transfer is governed by an adequacy decision of the European Commission (including the EU–US Data Privacy Framework, for companies that adhere to it) or by the Commission's standard contractual clauses.</p>
+<p>Service data is hosted in the European Union (Supabase, Hetzner). Some processors listed above belong to groups established outside the Union, in particular in the United States (Anthropic, Stripe, Resend, Cloudflare, Apple, Google, Meta, Shodan), or in Australia (Have I Been Pwned, which receives only the addresses to check). Where they process personal data outside the Union, the transfer is governed by an adequacy decision of the European Commission (including the EU–US Data Privacy Framework, for companies that adhere to it) or by the Commission's standard contractual clauses.</p>
 <h2>Usage statistics</h2>
 <p>Screens opened, usage events, session durations, app version, system, device model, language and country are sent at each use, linked to your session token (JWT) and therefore to your account. Purpose: to measure usage, diagnose problems and improve the app. These statistics are <strong>pseudonymised</strong>: linked to your account for the purposes of measurement, never used to solicit you nor passed to an advertiser; no advertising identifier is used and nothing is resold. They never include the content of a report, a domain, a leaked e-mail address or the text of an agreement. Retention: 13 months. This collection has no switch in the app's settings; to object to it, write to charlesvenayre@me.com. The measurement of advertising campaigns, described in the next section, is separate from these statistics and takes place only with your explicit consent.</p>
 <h2>Advertising and campaign measurement (Meta SDK)</h2>
@@ -154,6 +159,9 @@
 <li><strong>Cloud connectors</strong> (credentials, inventory): until disconnection, erased immediately afterwards; only the latest synchronisation result is kept.</li>
 <li><strong>Ticketing tool tokens</strong> (GLPI, Trello, GitHub): until disconnection, erased immediately afterwards.</li>
 <li><strong>White label</strong> (logo, colours, footer): until you remove them.</li>
+<li><strong>Availability measurements</strong>: 90 days; daily summary, 2 years.</li>
+<li><strong>Trap hits</strong> (beginning of the IP address, fingerprint, browser): 90 days.</li>
+<li><strong>Site pulse and DNS trap counters</strong> (no address): 90 days; daily summary, 2 years (DNS trap: 2 years).</li>
 </ul>
 <h2>Minors</h2>
 <p>Cyber is a professional tool intended for businesses and their representatives; it is not aimed at children and does not knowingly collect their data.</p>
